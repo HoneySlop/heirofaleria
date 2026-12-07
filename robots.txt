@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://heirofaleria.com/sitemap.xml

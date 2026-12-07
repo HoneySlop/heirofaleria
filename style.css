@@ -441,3 +441,35 @@ html, body { overflow-x: clip; max-width: 100%; }
   .author p { font-size: 1.12rem; }
 }
 @media (max-width: 860px) { .c3 { top: 4%; right: 4%; width: 40px; height: 60px; } .c6 { display: none; } }
+
+/* final review */
+.logo-h { margin: 0; font-size: 0; line-height: 0; }
+/* the call to action is on screen within two seconds */
+.hook span { animation-delay: 0.4s !important; }
+.pitch { animation-delay: 0.8s; }
+.buttons { animation-delay: 1.2s; }
+.trust { animation-delay: 1.5s; }
+.foot a { min-width: 44px; text-align: center; }
+@media (max-width: 860px) { .hero-art { margin-top: 26px; } }
+
+/* episode grid adapts to any number of episodes */
+.bento .ep-last .ep-flag { position: absolute; top: 10px; left: 10px; z-index: 3; margin: 0; }
+@media (min-width: 861px) {
+  .bento .ep.d-s2 { grid-column-start: 2; }
+  .bento .ep.d-w2 { grid-column-end: span 2; }
+  .bento .ep.d-w3 { grid-column-end: span 3; }
+  .bento .ep.ep-last.d-wide:not(.ep-first):not(.ep-latest) { display: block; background: #000; }
+  .bento .ep.ep-last.d-wide:not(.ep-first):not(.ep-latest) img { position: absolute; inset: 0; width: 100%; height: 100%; aspect-ratio: auto; object-fit: cover; object-position: 50% 30%; }
+  .bento .ep.ep-last.d-wide:not(.ep-first):not(.ep-latest) .ep-cap { position: absolute; inset: 0 40% 0 0; justify-content: flex-end; padding: 18px; background: linear-gradient(90deg, rgba(4,7,26,0.88) 30%, transparent); }
+  .bento .ep.ep-last.d-wide .ep-flag { position: static; margin-bottom: 6px; }
+}
+@media (max-width: 860px) {
+  .bento .ep.ep-last.m-wide:not(.ep-first):not(.ep-latest) { display: block; background: #000; grid-column: span 2; aspect-ratio: 16 / 7; }
+  .bento .ep.ep-last.m-wide:not(.ep-first):not(.ep-latest) img { position: absolute; inset: 0; width: 100%; height: 100%; aspect-ratio: auto; object-fit: cover; object-position: 50% 30%; }
+  .bento .ep.ep-last.m-wide:not(.ep-first):not(.ep-latest) .ep-cap { position: absolute; inset: 0 40% 0 0; justify-content: flex-end; padding: 18px; background: linear-gradient(90deg, rgba(4,7,26,0.88) 30%, transparent); }
+  .bento .ep.ep-last.m-wide .ep-flag { position: static; margin-bottom: 6px; }
+}
+@media (max-width: 860px) {
+  .trust { font-size: 0.92rem; text-wrap: balance; }
+  .trust i { margin: 0 6px; }
+}
