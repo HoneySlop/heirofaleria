@@ -31,7 +31,7 @@ var EPISODES = [
     if (e.n === 1) cap.appendChild(el("b", "ep-flag", "Start here"));
     if (e.n === latest) cap.appendChild(el("b", "ep-flag ep-flag-new", "Latest"));
     cap.appendChild(el("strong", "", "Episode " + e.n));
-    cap.appendChild(el("em", "", e.n === 1 ? "Where the story begins." : e.date));
+    if (e.n === 1) cap.appendChild(el("em", "", "Where the story begins."));
     a.appendChild(cap);
     list.appendChild(a);
   });
