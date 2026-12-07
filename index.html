@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Heir of Aleria</title>
+<meta name="description" content="The most powerful clan. Destroyed. The last of her kind. Heir of Aleria, a fantasy webtoon by HoneySlop. Read free on WEBTOON.">
+<link rel="canonical" href="https://heirofaleria.com/">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Heir of Aleria">
+<meta property="og:description" content="A fantasy webtoon by HoneySlop. Read free on WEBTOON.">
+<meta property="og:url" content="https://heirofaleria.com/">
+<meta property="og:image" content="https://heirofaleria.com/assets/share-card.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@HeirOfAleria">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="motes" aria-hidden="true"></canvas>
+<div id="cursor-glow" aria-hidden="true"></div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="cg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/><stop offset="0.35" stop-color="#bfeaff"/><stop offset="1" stop-color="#4fb4e8"/>
+    </linearGradient>
+    <symbol id="crystal" viewBox="0 0 100 150">
+      <polygon points="50,0 100,40 50,150 0,40" fill="url(#cg)"/>
+      <polygon points="50,0 100,40 50,52" fill="#ffffff" opacity="0.55"/>
+      <polygon points="50,0 0,40 50,52" fill="#ffffff" opacity="0.2"/>
+      <polygon points="100,40 50,150 50,52" fill="#1c7fc0" opacity="0.35"/>
+      <polyline points="0,40 50,52 100,40" fill="none" stroke="#ffffff" stroke-opacity="0.7" stroke-width="1.2"/>
+      <line x1="50" y1="52" x2="50" y2="150" stroke="#ffffff" stroke-opacity="0.5" stroke-width="1"/>
+    </symbol>
+  </defs>
+</svg>
+
+<main>
+
+<section class="hero" id="top">
+  <div class="crystals" aria-hidden="true">
+    <svg class="c c1" data-depth="0.9"><use href="#crystal"/></svg>
+    <svg class="c c2" data-depth="0.5"><use href="#crystal"/></svg>
+    <svg class="c c3" data-depth="1.3"><use href="#crystal"/></svg>
+    <svg class="c c4" data-depth="0.35"><use href="#crystal"/></svg>
+    <svg class="c c5" data-depth="0.7"><use href="#crystal"/></svg>
+    <svg class="c c6" data-depth="1.1"><use href="#crystal"/></svg>
+  </div>
+
+  <div class="hero-text">
+    <img class="logo" src="assets/logo.png" alt="Heir of Aleria" width="1000" height="534">
+    <p class="hook"><span>The last of her kind.</span></p>
+    <p class="pitch">Hunted.</p>
+    <div class="buttons">
+      <a class="btn btn-crystal" href="https://www.webtoons.com/en/canvas/heir-of-aleria/episode-1/viewer?title_no=1146486&amp;episode_no=1">Start reading free on WEBTOON</a>
+    </div>
+    <p class="trust">11 episodes <i></i> Free to read <i></i> Ongoing series</p>
+  </div>
+
+  <div class="hero-art" data-depth="0.25">
+    <div class="halo"></div>
+    <img src="assets/rags-and-mr-mouse.png" alt="Rags holding out Mr. Mouse in her open hands" width="846" height="985">
+  </div>
+
+  <a class="scroll-cue" href="#opening" aria-label="Scroll to the opening pages"><svg viewBox="0 0 100 150"><use href="#crystal"/></svg></a>
+</section>
+
+<section class="block opening" id="opening">
+  <h2 class="reveal">How it begins</h2>
+  <a class="strip" href="https://www.webtoons.com/en/canvas/heir-of-aleria/episode-1/viewer?title_no=1146486&amp;episode_no=1" aria-label="Read the rest of Episode 1 on WEBTOON">
+    <img class="reveal" src="assets/opening-1.jpg" alt="Speech bubbles in the dark: It's so cold... and dark... but I deserve this. Because mommy and daddy were evil" width="800" height="720" loading="lazy">
+    <img class="reveal" src="assets/opening-2.jpg" alt="Rags, a small white-haired girl, hugs herself against a stone wall: and... so am I" width="800" height="780" loading="lazy">
+    <img class="reveal" src="assets/opening-3.jpg" alt="Rags shivers in the corner of her cell, then a loud screech" width="800" height="750" loading="lazy">
+  </a>
+  <p class="reveal after-strip"><a class="btn btn-crystal" href="https://www.webtoons.com/en/canvas/heir-of-aleria/episode-1/viewer?title_no=1146486&amp;episode_no=1">Continue reading free on WEBTOON</a></p>
+</section>
+
+<div class="divider divider-star reveal" aria-hidden="true"><img src="assets/star-of-izonia.png" alt="" width="900" height="900" loading="lazy"></div>
+
+<section class="block" id="episodes">
+  <h2 class="reveal">Episodes</h2>
+  <p class="sub reveal">Eleven episodes so far, free to read on WEBTOON. New episodes one to two times a month.</p>
+  <div class="episodes bento" id="episode-list"></div>
+</section>
+
+<div class="divider reveal" aria-hidden="true"><svg viewBox="0 0 100 150"><use href="#crystal"/></svg></div>
+
+<section class="block about" id="about">
+  <div class="author reveal">
+    <img src="assets/author-honeyslop.jpg" alt="Honeyslop, drawn as a horned, grinning beast" width="480" height="480" loading="lazy">
+    <div class="author-text">
+      <h2>About the author</h2>
+      <p>Hi, I'm Honeyslop. I write and draw every page of Heir of Aleria myself, fitting it around a part-time job. Each episode takes me a few weeks, from script to final panel.</p>
+      <p>My goal is to make this comic my full-time work, so the story reaches you faster. Thank you for reading.</p>
+      <p class="sign">Love, Honeyslop</p>
+      <p class="author-links"><a href="https://www.youtube.com/@HoneySlop">YouTube @HoneySlop</a><a href="https://x.com/Honeyslop">X @Honeyslop</a><a href="https://www.instagram.com/Honeyslop">Instagram @Honeyslop</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="support">
+  <h2 class="reveal">Help make Heir of Aleria a full-time series</h2>
+  <p class="sub reveal">Every patron means more time drawing and faster episodes.</p>
+  <div class="tiers">
+    <a class="tier tier-start reveal" href="https://www.patreon.com/HoneySlop">
+      <span class="flag">Best place to start</span>
+      <span class="gems" aria-hidden="true"><svg viewBox="0 0 100 150"><use href="#crystal"/></svg></span>
+      <h3>Supporter</h3>
+      <p class="price"><sup>$</sup>5<small>a month</small></p>
+      <ul><li>Every episode in full resolution</li><li>Sneak peeks while I'm still drawing</li><li>A seat in the secret Discord chat</li></ul>
+      <span class="join">Join for $5 a month</span>
+    </a>
+    <a class="tier tier-mid reveal" href="https://www.patreon.com/HoneySlop">
+      <span class="gems" aria-hidden="true"><svg viewBox="0 0 100 150"><use href="#crystal"/></svg><svg viewBox="0 0 100 150"><use href="#crystal"/></svg></span>
+      <h3>Royalty</h3>
+      <p class="price"><sup>$</sup>10<small>a month</small></p>
+      <p class="adds">Everything in Supporter, plus</p>
+      <ul><li>Concept art for the characters and places of Aleria</li><li>My YouTube videos a few days early</li></ul>
+      <span class="join">Join for $10 a month</span>
+    </a>
+    <a class="tier tier-top reveal" href="https://www.patreon.com/HoneySlop">
+      <span class="gems" aria-hidden="true"><svg viewBox="0 0 100 150"><use href="#crystal"/></svg><svg viewBox="0 0 100 150"><use href="#crystal"/></svg><svg viewBox="0 0 100 150"><use href="#crystal"/></svg></span>
+      <h3>Aleric</h3>
+      <p class="price"><sup>$</sup>30<small>a month</small></p>
+      <p class="patron-line">For readers who want to fund the series.</p>
+      <p class="adds">Everything in Royalty, plus</p>
+      <ul><li>Your name in the credits, on WEBTOON and YouTube</li><li>New character designs and names before anyone else</li><li>Fan requests</li><li>The Aleric role on Discord</li></ul>
+      <span class="join">Join for $30 a month</span>
+    </a>
+  </div>
+  <p class="fine reveal">Full tier details are on Patreon.</p>
+</section>
+
+</main>
+
+<footer class="foot">
+  <a href="https://www.webtoons.com/en/canvas/heir-of-aleria/list?title_no=1146486">WEBTOON</a>
+  <a href="https://www.patreon.com/HoneySlop">Patreon</a>
+  <a href="https://x.com/HeirOfAleria">X</a>
+  <a href="https://discord.gg/2KPyDTeYnv">Discord</a>
+  <a href="https://www.youtube.com/@HoneySlop">YouTube</a>
+</footer>
+
+<a class="sticky-read" id="sticky-read" href="https://www.webtoons.com/en/canvas/heir-of-aleria/episode-1/viewer?title_no=1146486&amp;episode_no=1">Start reading free on WEBTOON</a>
+
+<script src="episodes.js"></script>
+<script src="effects.js"></script>
+</body>
+</html>
